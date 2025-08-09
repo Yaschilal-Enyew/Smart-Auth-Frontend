@@ -1,0 +1,151 @@
+/* header.css */
+
+.header {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background: #ffffffd9;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* 🌟 Title */
+.header h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.header h1 span {
+  font-weight: bold;
+  color: #7b61ff;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+/* ✨ Glow animation for "Developer" */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #7b61ff, 0 0 10px #7b61ff;
+  }
+  to {
+    text-shadow: 0 0 10px #a18cd1, 0 0 20px #a18cd1;
+  }
+}
+
+.header h2 {
+  font-size: 1.6rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.header h4 {
+  font-size: 1rem;
+  color: #ff6f61;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.header p {
+  font-size: 1rem;
+  color: #555;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+/* 🔘 Logout Button */
+.logout {
+  padding: 12px 24px;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background: linear-gradient(to right, #8e9eab, #eef2f3);
+  color: #333;
+}
+
+/* 🌀 Fade-in */
+@keyframes fadeIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header h2 {
+    font-size: 1.3rem;
+  }
+
+  .header p {
+    font-size: 0.95rem;
+  }
+
+  .logout {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+}
+
+.typed-text {
+  display: inline-block;
+  color: #0ea5e9; /* sky-blue or any color you like */
+  border-right: 2px solid #0ea5e9;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 2s steps(20, end), blink 0.75s step-end infinite, erase 2s steps(20, end) 4s forwards, retype 2s steps(20, end) 6s infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes erase {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0;
+  }
+}
+
+@keyframes retype {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #0ea5e9;
+  }
+}
